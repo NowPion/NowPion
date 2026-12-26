@@ -105,49 +105,6 @@
 
 ---
 
-## 📊 GitHub Analytics · 数据仪表盘
-
-<div align="center">
-
-<!-- Full-width Profile Summary & Yearly Calendar -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=NowPion&theme=tokyonight" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=NowPion&theme=default" />
-  <img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=NowPion&theme=tokyonight" alt="Profile Details" />
-</picture>
-
-<br/><br/>
-
-<!-- Stats + Most Commit Languages -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=NowPion&theme=tokyonight" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=NowPion&theme=default" />
-  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=NowPion&theme=tokyonight" alt="GitHub Stats" />
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=NowPion&theme=tokyonight" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=NowPion&theme=default" />
-  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=NowPion&theme=tokyonight" alt="Most Commit Languages" />
-</picture>
-
-<br/><br/>
-
-<!-- Streak Stats + Productive Time (UTC+8) -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=NowPion&theme=tokyonight&hide_border=true&border_radius=8" />
-  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=NowPion&theme=default&hide_border=true&border_radius=8" />
-  <img width="58%" src="https://streak-stats.demolab.com/?user=NowPion&theme=tokyonight&hide_border=true&border_radius=8" alt="GitHub Streak" />
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=NowPion&theme=tokyonight&utcOffset=8" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=NowPion&theme=default&utcOffset=8" />
-  <img width="39%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=NowPion&theme=tokyonight&utcOffset=8" alt="Productive Time UTC+8" />
-</picture>
-
-</div>
-
----
-
 ## 🐍 Contribution Snake · 贡献图贪吃蛇
 
 <div align="center">
