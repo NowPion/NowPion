@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="168" viewBox="0 0 900 168" fill="none">
+  <defs>
+    <linearGradient id="blogBgD" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1a1b27"/>
+      <stop offset="60%" stop-color="#20253a"/>
+      <stop offset="100%" stop-color="#2b2645"/>
+    </linearGradient>
+    <linearGradient id="blogAccentD" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7aa2f7"/>
+      <stop offset="50%" stop-color="#7dcfff"/>
+      <stop offset="100%" stop-color="#bb9af7"/>
+    </linearGradient>
+    <clipPath id="blogClipD">
+      <rect x="0" y="0" width="900" height="168" rx="12"/>
+    </clipPath>
+  </defs>
+  <style>
+    .kicker { font: 600 11px 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace; fill: #7dcfff; letter-spacing: 0.08em; }
+    .title { font: 800 28px -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif; fill: #c0caf5; }
+    .desc { font: 400 14px -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif; fill: #a9b1d6; }
+    .pill { font: 600 11px 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace; fill: #c0caf5; }
+    .cta { font: 700 13px -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; fill: #1a1b27; }
+    .url { font: 500 12px 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace; fill: #787c99; }
+    .pulse { animation: pulseD 2.6s ease-in-out infinite; }
+    @keyframes pulseD { 0%, 100% { opacity: 0.9; } 50% { opacity: 0.45; } }
+  </style>
+
+  <g clip-path="url(#blogClipD)">
+    <rect width="900" height="168" fill="url(#blogBgD)"/>
+    <rect x="0" y="0" width="5" height="168" fill="url(#blogAccentD)"/>
+    <circle cx="820" cy="36" r="110" fill="#7aa2f7" fill-opacity="0.10"/>
+    <circle cx="720" cy="145" r="85" fill="#bb9af7" fill-opacity="0.09"/>
+
+    <!-- Live dot & kicker -->
+    <circle class="pulse" cx="38" cy="34" r="4" fill="#9ece6a"/>
+    <text x="50" y="38" class="kicker">PERSONAL TECH BLOG · 个人技术博客</text>
+
+    <!-- Title & description -->
+    <text x="34" y="76" class="title">Niezidong's Tech Notes</text>
+    <text x="34" y="102" class="desc">记录与分享技术开发实践与思考 · 架构设计 / 逆向工程 / MCP / 全栈实战</text>
+
+    <!-- Topic pills -->
+    <g transform="translate(34, 122)">
+      <rect x="0" y="0" width="90" height="24" rx="12" fill="#24283b" stroke="#3b4261"/>
+      <text x="45" y="16" text-anchor="middle" class="pill">Spring Boot</text>
+
+      <rect x="98" y="0" width="76" height="24" rx="12" fill="#24283b" stroke="#3b4261"/>
+      <text x="136" y="16" text-anchor="middle" class="pill">MCP · AI</text>
+
+      <rect x="182" y="0" width="74" height="24" rx="12" fill="#24283b" stroke="#3b4261"/>
+      <text x="219" y="16" text-anchor="middle" class="pill">逆向工程</text>
+
+      <rect x="264" y="0" width="74" height="24" rx="12" fill="#24283b" stroke="#3b4261"/>
+      <text x="301" y="16" text-anchor="middle" class="pill">架构设计</text>
+
+      <rect x="346" y="0" width="64" height="24" rx="12" fill="#24283b" stroke="#3b4261"/>
+      <text x="378" y="16" text-anchor="middle" class="pill">Docker</text>
+
+      <rect x="418" y="0" width="52" height="24" rx="12" fill="#24283b" stroke="#3b4261"/>
+      <text x="444" y="16" text-anchor="middle" class="pill">安全</text>
+    </g>
+
+    <!-- Right CTA button -->
+    <g transform="translate(698, 56)">
+      <rect x="0" y="0" width="166" height="42" rx="21" fill="url(#blogAccentD)"/>
+      <text x="83" y="26" text-anchor="middle" class="cta">Visit Blog →</text>
+      <text x="83" y="64" text-anchor="middle" class="url">blog.newpon.top</text>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="899" height="167" rx="12" stroke="#292e42"/>
+</svg>

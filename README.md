@@ -12,7 +12,7 @@
 <!-- Animated Typing Subtitle -->
 <p>
   <a href="https://github.com/NowPion">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3200&pause=1000&color=7AA2F7&center=true&vCenter=true&multiline=false&width=680&height=42&lines=Hi+there!+I'm+NowPion+(%E8%81%82%E5%AD%90%E6%A0%8B)+%F0%9F%91%8B;Full-Stack+Dev+%7C+Java+%C2%B7+Python+%C2%B7+Go+%C2%B7+Vue3+%C2%B7+TS;Building+Multi-Agent+AIOps+%26+High-Concurrency+Systems;Turning+ideas+into+reliable%2C+shipped+software+%E2%9A%A1" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3200&pause=1000&color=7AA2F7&center=true&vCenter=true&multiline=false&width=680&height=42&lines=Hi+there!+I'm+NowPion+(%E8%81%82%E5%AD%90%E6%A0%8B)+%F0%9F%91%8B;Full-Stack+Dev+%7C+Java+%C2%B7+Python+%C2%B7+Go+%C2%B7+Vue3+%C2%B7+TS;Writing+deep+dives+%40+blog.newpon.top+%E2%9C%8D%EF%B8%8F;Turning+ideas+into+reliable%2C+shipped+software+%E2%9A%A1" alt="Typing SVG" />
   </a>
 </p>
 
@@ -44,15 +44,42 @@
   </picture>
 </div>
 
+---
+
+## ✍️ Tech Blog · 技术博客
+
+<div align="center">
+  <a href="https://blog.newpon.top" target="_blank">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/blog-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/blog-light.svg" />
+      <img width="100%" src="./assets/blog-dark.svg" alt="Niezidong's Tech Blog - blog.newpon.top" />
+    </picture>
+  </a>
+</div>
+
 <br/>
 
-- 🎓 **Education / 教育背景**：山东工程职业技术大学 · 本科（Shandong Vocational University of Engineering）
-- 💼 **Experience / 实习经历**：全栈开发实习生 @ 山西松茂科技有限公司 — 独立承接并交付 8 个客户项目，完成百余业务接口与页面及 12 套 Docker 环境部署
-- 🚀 **What I Build / 关注方向**：
-  - 高并发分布式系统（Netty 长连接网关、RocketMQ 可靠投递、ShardingSphere 分库分表）
-  - Multi-Agent 智能运维与 MCP 工具链（LangGraph、FastMCP、HITL 人工审批断点续跑）
-  - 全栈工程化与云原生交付（Spring Boot / FastAPI / Go + Vue3 + TypeScript + Docker / K8s）
-- 🌐 **Open to / 欢迎交流**：全栈开发、AI Agent 应用、云原生与性能优化相关话题 · [blog.newpon.top](https://blog.newpon.top)
+### 📝 Latest Posts · 最新文章
+
+| Date · 日期 | Article · 文章标题 | Topic · 标签 |
+| :--- | :--- | :--- |
+| `2026-12-05` | [解题桥：基于 Electron + Fastify + Rust 的跨端 AI 截屏解题工具架构与实战](https://blog.newpon.top/2026/12/06/%E8%A7%A3%E9%A2%98%E6%A1%A5%E5%85%A8%E6%A0%88%E6%9E%B6%E6%9E%84%E4%B8%8E%E5%AE%9E%E6%88%98%E8%A7%A3%E6%9E%90/) | `架构设计` `Electron` |
+| `2026-11-07` | [汽水音乐歌词协议逆向：从 Electron ASAR 到 KRC 实时同步](https://blog.newpon.top/2026/11/07/%E6%B1%BD%E6%B0%B4%E9%9F%B3%E4%B9%90%E6%AD%8C%E8%AF%8D%E5%8D%8F%E8%AE%AE%E9%80%86%E5%90%91%E4%B8%8E%E5%AE%9E%E6%97%B6%E5%90%8C%E6%AD%A5/) | `逆向工程` `Frida` |
+| `2026-10-13` | [宿舍网络自由：Dell Wyse 3040 软路由实战 GiWiFi 校园网逆向与自动保活](https://blog.newpon.top/2026/10/13/dell-wyse3040-giwifi-autologin/) | `软路由` `逆向` |
+| `2026-10-02` | [sub2api 计费绕过：一个 TOCTOU 竞态如何把账单清零](https://blog.newpon.top/2026/10/02/sub2api%E8%AE%A1%E8%B4%B9%E7%BB%95%E8%BF%87%E6%BC%8F%E6%B4%9E/) | `PostgreSQL` `Go` `安全` |
+| `2026-09-12` | [SIP 软电话全栈架构与实战解析](https://blog.newpon.top/2026/09/12/SIP%E8%BD%AF%E7%94%B5%E8%AF%9D%E5%85%A8%E6%A0%88%E6%9E%B6%E6%9E%84%E4%B8%8E%E5%AE%9E%E6%88%98%E8%A7%A3%E6%9E%90/) | `SIP` `FreeSWITCH` |
+| `2026-09-10` | [AI 调用 JMeter 自动化压测](https://blog.newpon.top/2026/09/10/AI%E8%B0%83%E7%94%A8JMeter%E5%8E%8B%E6%B5%8B/) | `MCP` `JMeter` |
+
+<div align="right">
+  <sub>
+    <a href="https://blog.newpon.top"><b>📚 阅读全部文章 / Read all posts →</b></a>
+    &nbsp;·&nbsp;
+    <a href="https://blog.newpon.top/atom.xml"><b>Atom 订阅</b></a>
+    &nbsp;·&nbsp;
+    <a href="https://blog.newpon.top/rss2.xml"><b>RSS</b></a>
+  </sub>
+</div>
 
 ---
 
@@ -88,72 +115,6 @@
 </p>
 
 </div>
-
----
-
-## 🚀 Featured Projects · 核心项目
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🤖 <a href="https://github.com/NowPion/senvt-agent">senvt-agent</a></h3>
-      <p><b>Multi-Agent 智能运维与发布控制台</b><br/>
-      <sub>AIOps platform powered by LangGraph with parallel Host / Container / K8s / Prometheus sub-agents, HITL approval checkpoints (PostgreSQL + SSE), shell safety guardrails, and Compose/K8s auto-rollback.</sub></p>
-      <p><code>Python 3.12</code> <code>FastAPI</code> <code>LangGraph</code> <code>Vue3</code> <code>TS</code> <code>PostgreSQL</code> <code>K8s</code></p>
-      <p>
-        <a href="https://github.com/NowPion/senvt-agent">GitHub</a> ·
-        <a href="https://gitee.com/niezidong/senvt-agent">Gitee</a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>📺 <a href="https://gitee.com/niezidong/qiyu-live-vue">七分直播 · Qiyu Live</a></h3>
-      <p><b>高并发分布式直播互动系统</b><br/>
-      <sub>Netty WebSocket/TCP dual-protocol gateway with Redis cross-node routing, RocketMQ delayed ack delivery, dual-buffer distributed ID generator (100k+ TPS), ShardingSphere 100-table sharding &amp; SVGA buffer queue.</sub></p>
-      <p><code>Spring Boot 3</code> <code>Dubbo 3</code> <code>Netty</code> <code>RocketMQ</code> <code>ShardingSphere</code> <code>Redis</code></p>
-      <p>
-        <a href="https://gitee.com/niezidong/qiyu-live-vue">Gitee</a>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>⚡ <a href="https://gitee.com/niezidong/uniapp-wechat-mcp">MCP 智能压测平台</a></h3>
-      <p><b>基于 FastMCP + Apache JMeter 的自动化压测工具链</b><br/>
-      <sub>Standardized MCP tooling allowing LLMs to orchestrate headless load tests with dynamic JMX generation, Constant Throughput Timer TPS control, one-click circuit break &amp; Eclipse MAT OOM diagnostics.</sub></p>
-      <p><code>Python 3.11</code> <code>FastMCP</code> <code>Apache JMeter</code> <code>Eclipse MAT</code></p>
-      <p>
-        <a href="https://gitee.com/niezidong/uniapp-wechat-mcp">Gitee</a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🛒 <a href="https://basichomemart.com">BasicHomemart</a></h3>
-      <p><b>东帝汶百货超市在线购物平台（海外生产）</b><br/>
-      <sub>Multi-channel PayPal &amp; Stripe payment architecture refactored with Strategy / Factory / Template patterns, idempotent Webhook handling, MyBatis N+1 SQL optimization &amp; automated backup/alerting.</sub></p>
-      <p><code>Spring Boot</code> <code>Vue3</code> <code>MySQL</code> <code>PayPal SDK</code> <code>Stripe SDK</code></p>
-      <p>
-        <a href="https://basichomemart.com">Live Site</a>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>💼 企快办微信小程序（欣快服务）</h3>
-      <p><b>全栈交付 · 领域事件驱动 + 微信支付闭环</b><br/>
-      <sub>Decoupled invoice &amp; SMS flows via ThreadLocal DomainEventPublisher, JSAPI payment/refund idempotency, Aliyun enterprise lookup (-30% drop-off), and silent login via custom <code>@MiniappAuth</code>.</sub></p>
-      <p><code>Uniapp</code> <code>Spring Boot</code> <code>MySQL</code> <code>WeChat Pay</code> <code>Aliyun API</code></p>
-      <p><sub>微信搜索：<b>欣快服务</b></sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🧩 More on GitHub · 更多开源项目</h3>
-      <ul>
-        <li><a href="https://github.com/NowPion/chaoxing-helper"><b>chaoxing-helper</b></a> — Chrome MV3 扩展 + OpenAI 兼容模型自动答题与识图</li>
-        <li><a href="https://github.com/NowPion/enterprise-im"><b>enterprise-im</b></a> — 企业级即时通讯系统（Go）</li>
-        <li><a href="https://github.com/NowPion/SIP_terminal"><b>SIP_terminal</b></a> — 跨平台 SIP 软电话客户端（Dart）</li>
-        <li><a href="https://github.com/NowPion/ResumeLab"><b>ResumeLab</b></a> — 智能在线简历编辑网站（TypeScript）</li>
-      </ul>
-    </td>
-  </tr>
-</table>
 
 ---
 
