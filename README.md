@@ -1,14 +1,20 @@
 <div align="center">
 
 <!-- Header Wave Banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:3b4261,100:7aa2f7&height=200&section=header&text=Zidong%20Nie%20%C2%B7%20%E8%81%82%E5%AD%90%E6%A0%8B&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Engineer%20%7C%20AI%20Agent%20%26%20Cloud-Native%20Builder&descAlignY=60&descSize=18&animation=fadeIn" alt="Header Banner" />
-
-<!-- Animated Typing Subtitle -->
-<a href="https://github.com/NowPion">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3200&pause=1000&color=7AA2F7&center=true&vCenter=true&multiline=false&width=680&height=42&lines=Hi+there!+I'm+NowPion+(%E8%81%82%E5%AD%90%E6%A0%8B)+%F0%9F%91%8B;Full-Stack+Dev+%7C+Java+%C2%B7+Python+%C2%B7+Go+%C2%B7+Vue3+%C2%B7+TS;Building+Multi-Agent+AIOps+%26+High-Concurrency+Systems;Turning+ideas+into+reliable%2C+shipped+software+%E2%9A%A1" alt="Typing SVG" />
-</a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
+  <img width="100%" src="./assets/header-dark.svg" alt="Header Banner" />
+</picture>
 
 <br/>
+
+<!-- Animated Typing Subtitle -->
+<p>
+  <a href="https://github.com/NowPion">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3200&pause=1000&color=7AA2F7&center=true&vCenter=true&multiline=false&width=680&height=42&lines=Hi+there!+I'm+NowPion+(%E8%81%82%E5%AD%90%E6%A0%8B)+%F0%9F%91%8B;Full-Stack+Dev+%7C+Java+%C2%B7+Python+%C2%B7+Go+%C2%B7+Vue3+%C2%B7+TS;Building+Multi-Agent+AIOps+%26+High-Concurrency+Systems;Turning+ideas+into+reliable%2C+shipped+software+%E2%9A%A1" alt="Typing SVG" />
+  </a>
+</p>
 
 <!-- Quick Badges & Links -->
 <p>
@@ -20,7 +26,7 @@
     <img src="https://img.shields.io/badge/Gitee-niezidong-c71d23?style=for-the-badge&logo=gitee&logoColor=white" alt="Gitee" />
   </a>
   <a href="mailto:niezhidong1234@gmail.com">
-    <img src="https://img.shields.io/badge/Email-niezhidong1234%40gmail.com-ea4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-Contact_Me-ea4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
 
