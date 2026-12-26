@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="232" viewBox="0 0 800 232" fill="none">
+  <style>
+    .mono { font: 13px 'Fira Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .title { font: 600 12px -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; fill: #57606a; }
+    .prompt { fill: #0969da; font-weight: 600; }
+    .cmd { fill: #1f2328; }
+    .key { fill: #0550ae; }
+    .str { fill: #116329; }
+    .arr { fill: #953800; }
+    .punct { fill: #57606a; }
+    .comment { fill: #8c959f; font-style: italic; }
+    .cursor { animation: blink 1.1s steps(1) infinite; }
+    @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+  </style>
+  <rect x="0.5" y="0.5" width="799" height="231" rx="12" fill="#ffffff" stroke="#d0d7de"/>
+  <rect x="0.5" y="0.5" width="799" height="34" rx="12" fill="#f6f8fa"/>
+  <rect x="0.5" y="22" width="799" height="13" fill="#f6f8fa"/>
+  <line x1="0.5" y1="35" x2="799.5" y2="35" stroke="#d0d7de"/>
+  <circle cx="22" cy="18" r="6" fill="#ff5f56"/>
+  <circle cx="42" cy="18" r="6" fill="#ffbd2e"/>
+  <circle cx="62" cy="18" r="6" fill="#27c93f"/>
+  <text x="400" y="22" text-anchor="middle" class="title">nowpion@dev: ~/profile — zsh</text>
+
+  <text x="26" y="64" class="mono"><tspan class="prompt">➜  ~</tspan> <tspan class="cmd">cat profile.json</tspan></text>
+  <text x="26" y="88" class="mono punct">{</text>
+  <text x="44" y="110" class="mono"><tspan class="key">"name"</tspan><tspan class="punct">: </tspan><tspan class="str">"Zidong Nie (聂子栋)"</tspan><tspan class="punct">,</tspan></text>
+  <text x="44" y="132" class="mono"><tspan class="key">"role"</tspan><tspan class="punct">: </tspan><tspan class="str">"Full-Stack &amp; AI Agent Developer"</tspan><tspan class="punct">,</tspan></text>
+  <text x="44" y="154" class="mono"><tspan class="key">"focus"</tspan><tspan class="punct">: [</tspan><tspan class="arr">"High Concurrency"</tspan><tspan class="punct">, </tspan><tspan class="arr">"Multi-Agent / MCP"</tspan><tspan class="punct">, </tspan><tspan class="arr">"Cloud-Native"</tspan><tspan class="punct">],</tspan></text>
+  <text x="44" y="176" class="mono"><tspan class="key">"stack"</tspan><tspan class="punct">: [</tspan><tspan class="arr">"Java"</tspan><tspan class="punct">, </tspan><tspan class="arr">"Python"</tspan><tspan class="punct">, </tspan><tspan class="arr">"Go"</tspan><tspan class="punct">, </tspan><tspan class="arr">"Vue3 + TS"</tspan><tspan class="punct">, </tspan><tspan class="arr">"K8s"</tspan><tspan class="punct">],</tspan></text>
+  <text x="44" y="198" class="mono"><tspan class="key">"motto"</tspan><tspan class="punct">: </tspan><tspan class="str">"Build reliable systems, automate the boring parts."</tspan> <tspan class="comment">// 让系统更稳，让自动化更聪明</tspan></text>
+  <text x="26" y="218" class="mono"><tspan class="punct">}</tspan></text>
+  <text x="50" y="218" class="mono"><tspan class="prompt">➜  ~</tspan></text>
+  <rect class="cursor" x="96" y="206" width="8" height="14" rx="1" fill="#0969da"/>
+</svg>
